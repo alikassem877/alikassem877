@@ -1,64 +1,26 @@
-# Hi, I'm Ali Kassem 👋
+# Ali Kassem
 
-**Junior Software Engineer | Full-Stack Developer**
+**Junior Software Engineer | Full-Stack Developer | .NET · Java · TypeScript**
 
-I'm a software developer focused on building practical web applications, backend systems, and reliable APIs. I enjoy solving problems, learning new technologies, and improving my software engineering skills.
+Software developer passionate about building reliable applications, secure APIs, and modern web solutions.
 
 📍 Beirut, Lebanon
 
-## Tech Stack
+### Tech Stack
+C# · .NET · Java · Spring Boot · TypeScript · JavaScript · React · Angular · Next.js · PostgreSQL · SQL Server · Docker
 
-- **Languages:** C#, TypeScript, JavaScript, SQL
-- **Frontend:** React, Next.js, HTML, CSS
-- **Backend:** ASP.NET Core, REST APIs, Entity Framework Core
-- **Databases:** PostgreSQL, SQLite
-- **Tools:** Git, GitHub, Docker, GitHub Actions, Prisma
-- **Testing:** xUnit, Testcontainers, Vitest
+### Featured Projects
+- **[TaskTracker – .NET](https://github.com/alikassem877/TaskTracker)** — Full-stack task management platform.
+- **[TaskTracker – Spring Boot](https://github.com/alikassem877/tasktracker-spring)** — Java-based task management application.
+- **[SwiftPulse Engine](https://github.com/alikassem877/SwiftPulse-Engine)** — ISO 20022 payment messaging simulation.
+- **[Dealer SaaS](https://github.com/alikassem877/dealer-saas)** — Dealership management platform.
+- **Baytak Care** — Property monitoring platform developed during my TechTalks internship.
 
-## Featured Projects
-
-### TaskTracker
-Full-stack task management application built with ASP.NET Core, React, TypeScript, and PostgreSQL.
-
-- Implemented authentication and role-based authorization.
-- Built task management, filtering, and pagination.
-- Used Docker and GitHub Actions for containerization and CI.
-- Added automated backend tests using xUnit and Testcontainers.
-
-🔗 [Live Demo](https://tasktracker71.netlify.app)  
-🔗 [Source Code](https://github.com/alikassem877/TaskTracker)
-
-### SwiftPulse Engine
-Payment processing application.
-
-- Built with ASP.NET Core and Next.js.
-- Uses TypeScript, Entity Framework Core, and SQLite.
-
-🔗 [Source Code](https://github.com/alikassem877/SwiftPulse-Engine)
-
-### Dealer SaaS
-Multi-tenant automotive dealership management platform built with Next.js, TypeScript, PostgreSQL, and Prisma.
-
-### Baytak Care
-Remote property monitoring platform developed as part of the TechTalks Software Engineering Internship.
-
-### BankSystem
-Banking system backend built with ASP.NET Core using a layered architecture.
-
-## Education
-
-**Technical License (LT) in Information Technology – Software**  
+### Education
+Technical License (LT) in Information Technology – Software  
 Al-Afaq University Institute
 
-## Languages
+### Connect
+[Portfolio](https://alikassem877.github.io/my-portfolio/) · [LinkedIn](https://www.linkedin.com/in/alikassem877/) · [Email](mailto:3alikassem123@gmail.com)
 
-- Arabic — Native
-- English — Intermediate
-
-## Connect With Me
-
-- 🌐 [Portfolio](https://alikassem877.github.io/my-portfolio/)
-- 💼 [LinkedIn](https://www.linkedin.com/in/alikassem877/)
-- 📧 3alikassem123@gmail.com
-
-I'm currently open to **Junior Full-Stack Developer** and **Junior .NET Developer** opportunities, including remote positions.
+**Open to Junior Software Engineer and Full-Stack Developer opportunities.**
