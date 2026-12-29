@@ -14,7 +14,7 @@ C# · .NET · Java · Spring Boot · TypeScript · JavaScript · React · Angula
 - **[TaskTracker – Spring Boot](https://github.com/alikassem877/tasktracker-spring)** — Java-based task management application.
 - **[SwiftPulse Engine](https://github.com/alikassem877/SwiftPulse-Engine)** — ISO 20022 payment messaging simulation.
 - **[Dealer SaaS](https://github.com/alikassem877/dealer-saas)** — Dealership management platform.
-- **Baytak Care** — Property monitoring platform developed during my TechTalks internship.
+- **[Baytak Care](techtalks-baytak-care.vercel.app)** — Property monitoring platform developed during my TechTalks internship.
 
 ### Education
 Technical License (LT) in Information Technology – Software  
